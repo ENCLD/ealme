@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Status 1</title>
-    <link rel="stylesheet" href="site.css?v=3">
+    <link rel="stylesheet" href="site.css?v=5">
 
     <style>
         /* Container alignment for language switchers */
@@ -133,24 +133,12 @@
 
     <main class="container">
 
-        <header class="sn-record-head">
-            <div class="sn-record-top">
-                <div class="sn-record-line">
-                    <span class="sn-record-type" data-i18n="rec-type">Statusrapport</span>
-                    <span class="sn-state" data-i18n="rec-state">Lukket &middot; levert</span>
-                </div>
-                <h1 data-i18n="header-title">Status 1</h1>
-                <p class="page-note" data-i18n="header-note">
-                    En oppsummering av bedriften basert på det vi har erfart i praksisen så langt, uke 34 til 38.
-                </p>
-            </div>
-            <dl class="sn-fields">
-                <div><dt data-i18n="rec-f-number">Nummer</dt><dd><span class="mono">STS0000001</span></dd></div>
-                <div><dt data-i18n="rec-f-period">Periode</dt><dd data-i18n="rec-v-period">Uke 34–38</dd></div>
-                <div><dt data-i18n="rec-f-assigned">Tildelt</dt><dd><span class="mini-avatars"><img src="img/moments/avatar_hamdi.jpg" alt=""><img src="img/moments/avatar_einar.jpg" alt=""></span>Hamdi &amp; Einar</dd></div>
-                <div><dt data-i18n="rec-f-company">Bedrift</dt><dd>KPMG Norge</dd></div>
-                <div><dt data-i18n="rec-f-category">Kategori</dt><dd data-i18n="rec-v-category">Bedriftsprofil</dd></div>
-            </dl>
+        <header class="page-header">
+            <p class="eyebrow" data-i18n="header-eyebrow">Dokumentasjon</p>
+            <h1 data-i18n="header-title">Status 1</h1>
+            <p class="page-note" data-i18n="header-note">
+                En oppsummering av bedriften basert på det vi har erfart i praksisen så langt, uke 34 til 38.
+            </p>
         </header>
 
         <ol class="sn-flow" aria-label="Prosjektfaser">
@@ -159,64 +147,6 @@
             <li class=""><b data-i18n="flow-3">Presentasjon</b><span data-i18n="flow-3-sub">Slutten av november</span></li>
             <li class=""><b data-i18n="flow-4">Ferdig</b><span data-i18n="flow-4-sub">Høst 2026</span></li>
         </ol>
-
-        <section class="stat-grid sn-scores">
-            <div class="stat-tile">
-                <span class="stat-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="9" />
-                        <path d="M3 12h18M12 3c2.5 2.6 4 5.9 4 9s-1.5 6.4-4 9c-2.5-2.6-4-5.9-4-9s1.5-6.4 4-9Z" />
-                    </svg>
-                </span>
-                <span class="stat-text">
-                    <span class="stat-value" data-count>155</span>
-                    <span class="stat-label" data-i18n="stat-countries-label">Land globalt</span>
-                </span>
-            </div>
-
-            <div class="stat-tile">
-                <span class="stat-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                        <circle cx="9" cy="8" r="3" />
-                        <path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6" />
-                        <circle cx="17" cy="9" r="2.5" />
-                        <path d="M15.5 14.2c2.6.5 4.5 2.7 4.5 5.3" />
-                    </svg>
-                </span>
-                <span class="stat-text">
-                    <span class="stat-value" data-count data-i18n="stat-global-employees-value">275 000+</span>
-                    <span class="stat-label" data-i18n="stat-global-employees-label">Ansatte globalt</span>
-                </span>
-            </div>
-
-            <div class="stat-tile">
-                <span class="stat-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                        <rect x="3" y="3" width="8" height="8" rx="1.5" />
-                        <rect x="13" y="3" width="8" height="8" rx="1.5" />
-                        <rect x="3" y="13" width="8" height="8" rx="1.5" />
-                        <rect x="13" y="13" width="8" height="8" rx="1.5" />
-                    </svg>
-                </span>
-                <span class="stat-text">
-                    <span class="stat-value" data-count data-i18n="stat-global-revenue-value">38,4 mrd. USD</span>
-                    <span class="stat-label" data-i18n="stat-global-revenue-label">Global omsetning 2024</span>
-                </span>
-            </div>
-
-            <div class="stat-tile">
-                <span class="stat-icon">
-                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                        <path d="M4 21V9l8-5 8 5v12" />
-                        <path d="M9 21v-6h6v6" />
-                    </svg>
-                </span>
-                <span class="stat-text">
-                    <span class="stat-value" data-count data-i18n="stat-norway-employees-value">1850+</span>
-                    <span class="stat-label" data-i18n="stat-norway-employees-label">Ansatte i Norge</span>
-                </span>
-            </div>
-        </section>
 
         <section class="projects">
 
@@ -239,7 +169,6 @@
 
 
             <article class="project-card sn-card" id="sec-industry">
-                <div class="sn-banner navy"></div>
                 <div class="project-header">
                     <span class="project-name" data-i18n="status-badge-industry">Bransje</span>
                     <h3 class="project-title" data-i18n="status-industry-title">Hva slags bedrift er KPMG?</h3>
@@ -253,20 +182,18 @@
             </article>
 
             <article class="project-card sn-card" id="sec-size">
-                <div class="sn-banner blue"></div>
                 <div class="project-header">
                     <span class="project-name" data-i18n="status-badge-size">Størrelse</span>
                 </div>
                 <p data-i18n="status-size-p1">
-                    Globalt opererer KPMG i rundt 155 land med over 275 000 ansatte, og hadde en global omsetning på 38,4 milliarder dollar i regnskapsåret 2024, en vekst på 5,4 % som var den høyeste veksten blant Big Four-selskapene det året. KPMG er likevel det minste av de fire store målt i både omsetning og antall ansatte.
+                    Globalt omsatte KPMG for 38,4 milliarder dollar i regnskapsåret 2024 og hadde over 275 000 ansatte (kilde: <a href="https://kpmg.com/xx/en/media/press-releases/2024/12/robust-growth-for-kpmg-as-global-revenues-rise-5-percent-to-us-dollar-38-point-4-billion.html" target="_blank" rel="noopener">KPMG</a>), fordelt på rundt 155 land, og i Norge er de rundt 1700 (kilde: <a href="https://kpmg.com/no/nb/om-oss/kontorer.html" target="_blank" rel="noopener">KPMG Norge</a>). Den globale omsetningen vokste med 5,4 %, den høyeste veksten blant Big Four-selskapene det året (kilde: <a href="https://www.cpapracticeadvisor.com/2025/01/10/kpmg-closed-out-2024-with-global-revenue-of-38-4-billion/154278/" target="_blank" rel="noopener">CPA Practice Advisor</a>). KPMG er likevel det minste av de fire store målt i både omsetning og antall ansatte.
                 </p>
                 <p data-i18n="status-size-p2">
-                    I Norge har KPMG mer enn 1850 ansatte fordelt på over 20 kontorer landet rundt, blant annet i Oslo, Bergen, Stavanger, Trondheim og Drammen. Inntektene økte med rundt 500 millioner kroner (18 %) fra 2023 til 2024. Advisory-avdelingen, der vår praksis hører hjemme, har vokst til nesten 700 medarbeidere og er nå KPMGs største forretningsområde i Norge målt i omsetning.
+                    I Norge har KPMG 10 kontorer, blant annet i Oslo, Bergen, Stavanger, Trondheim, Drammen og Kristiansand. Omsetningen i Norge var på rundt 3,3 milliarder kroner i 2024, en vekst på 15,3 % (kilde: <a href="https://kpmg.com/no/nb/om-oss/ars-barekraftsrapport/ars-og-barekraftsrapport-2024.html" target="_blank" rel="noopener">KPMG Norges årsrapport 2024</a>). Praksisen vår hører hjemme i Advisory-avdelingen.
                 </p>
             </article>
 
             <article class="project-card sn-card" id="sec-tasks">
-                <div class="sn-banner green"></div>
                 <div class="project-header">
                     <span class="project-name" data-i18n="status-badge-tasks">Arbeidsoppgaver</span>
                 </div>
@@ -283,7 +210,6 @@
             </article>
 
             <article class="project-card sn-card" id="sec-highlights">
-                <div class="sn-banner gold"></div>
                 <div class="project-header">
                     <span class="project-name" data-i18n="status-badge-highlights">Utfordringer &amp; høydepunkter</span>
                 </div>
@@ -297,7 +223,6 @@
             </article>
 
             <article class="project-card sn-card" id="sec-other">
-                <div class="sn-banner teal"></div>
                 <div class="project-header">
                     <span class="project-name" data-i18n="status-badge-other">Annet</span>
                 </div>
@@ -326,7 +251,8 @@
         </section>
 
         <p class="sources" data-i18n="status-sources">
-            Kilder: <a href="https://www.cpapracticeadvisor.com/2025/01/10/kpmg-closed-out-2024-with-global-revenue-of-38-4-billion/154278/" target="_blank" rel="noopener">CPA Practice Advisor</a>,
+            Kilder: <a href="https://kpmg.com/xx/en/media/press-releases/2024/12/robust-growth-for-kpmg-as-global-revenues-rise-5-percent-to-us-dollar-38-point-4-billion.html" target="_blank" rel="noopener">KPMG</a>,
+            <a href="https://www.cpapracticeadvisor.com/2025/01/10/kpmg-closed-out-2024-with-global-revenue-of-38-4-billion/154278/" target="_blank" rel="noopener">CPA Practice Advisor</a>,
             <a href="https://www.statista.com/statistics/484041/number-of-employees-of-kpmg/" target="_blank" rel="noopener">Statista</a>,
             <a href="https://www.finansavisen.no/revisjon-og-radgivning/2024/05/26/8134855/kpmg-fusjonerer-med-kpmg" target="_blank" rel="noopener">Finansavisen</a>, egne ukelogger og prosjekter-siden.
         </p>
@@ -347,15 +273,6 @@
                 "flow-3-sub": "End of November",
                 "flow-4": "Done",
                 "flow-4-sub": "Autumn 2026",
-                "rec-type": "Status report",
-                "rec-state": "Closed &middot; delivered",
-                "rec-f-number": "Number",
-                "rec-f-period": "Period",
-                "rec-v-period": "Weeks 34–38",
-                "rec-f-assigned": "Assigned to",
-                "rec-f-company": "Company",
-                "rec-f-category": "Category",
-                "rec-v-category": "Company profile",
                 "sn-go-further": "Go further",
                 "highlights-quote": "&laquo;The road is made by walking&raquo;",
                 "g-1": "First day 🎉",
@@ -381,13 +298,6 @@
                 "header-eyebrow": "Documentation",
                 "header-title": "Status 1",
                 "header-note": "A summary of the company based on what we've learned during our internship so far, weeks 34 to 38.",
-                "stat-countries-label": "Countries worldwide",
-                "stat-global-employees-value": "275,000+",
-                "stat-global-employees-label": "Employees worldwide",
-                "stat-global-revenue-value": "$38.4bn",
-                "stat-global-revenue-label": "Global revenue 2024",
-                "stat-norway-employees-value": "1,850+",
-                "stat-norway-employees-label": "Employees in Norway",
                 "status-heading": "About the company: status after week 38",
                 "status-intro": "Based on what we've experienced during our internship at KPMG so far, and a bit of research online, we summarize here what kind of company this is, how big it is, what we've concretely worked on, and what has stood out along the way.",
                 "status-badge-industry": "Industry",
@@ -396,8 +306,8 @@
                 "status-industry-p2": "A distinguishing feature of our internship is that we work at the intersection of the consulting industry and technology: we're exploring how KPMG can adopt AI tools such as Claude Code in development work on the ServiceNow platform. This shows that the company actively invests in new technology and internal innovation, not just traditional audit and advisory services.",
                 "status-badge-size": "Size",
                 "status-size-title": "Size and revenue",
-                "status-size-p1": "Globally, KPMG operates in around 155 countries with more than 275,000 employees, and reported global revenue of $38.4 billion in fiscal year 2024, a 5.4% increase which was the highest growth among the Big Four firms that year. KPMG is nevertheless the smallest of the Big Four measured by both revenue and headcount.",
-                "status-size-p2": "In Norway, KPMG has more than 1,850 employees across more than 20 offices nationwide, including Oslo, Bergen, Stavanger, Trondheim and Drammen. Revenue grew by around 500 million NOK (18%) from 2023 to 2024. The Advisory division, where our internship is based, has grown to almost 700 employees and is now KPMG's largest business area in Norway by revenue.",
+                "status-size-p1": "Globally, KPMG had revenue of $38.4 billion in fiscal year 2024 and more than 275,000 employees (source: <a href=\"https://kpmg.com/xx/en/media/press-releases/2024/12/robust-growth-for-kpmg-as-global-revenues-rise-5-percent-to-us-dollar-38-point-4-billion.html\" target=\"_blank\" rel=\"noopener\">KPMG</a>), spread across around 155 countries, and in Norway there are around 1,700 (source: <a href=\"https://kpmg.com/no/nb/om-oss/kontorer.html\" target=\"_blank\" rel=\"noopener\">KPMG Norway</a>). Global revenue grew by 5.4%, the highest growth among the Big Four firms that year (source: <a href=\"https://www.cpapracticeadvisor.com/2025/01/10/kpmg-closed-out-2024-with-global-revenue-of-38-4-billion/154278/\" target=\"_blank\" rel=\"noopener\">CPA Practice Advisor</a>). KPMG is nevertheless the smallest of the Big Four measured by both revenue and headcount.",
+                "status-size-p2": "In Norway, KPMG has 10 offices, including Oslo, Bergen, Stavanger, Trondheim, Drammen and Kristiansand. Revenue in Norway was around NOK 3.3 billion in 2024, a growth of 15.3% (source: <a href=\"https://kpmg.com/no/nb/om-oss/ars-barekraftsrapport/ars-og-barekraftsrapport-2024.html\" target=\"_blank\" rel=\"noopener\">KPMG Norway annual report 2024</a>). Our internship is based in the Advisory division.",
                 "status-badge-tasks": "Tasks",
                 "status-tasks-title": "Your tasks",
                 "status-tasks-p1": "The internship started with onboarding and certification courses in ServiceNow, along with setting up tools such as Claude accounts and a dedicated PDI instance. We then moved on to testing and evaluating the AI tools Claude Code and Now Assist for ServiceNow development, and exploring ways to bridge Claude Code with a ServiceNow instance via Studio and Source Control, so code can be developed locally and imported back into the platform.",
@@ -408,7 +318,7 @@
                 "status-highlights-p2": "The most exciting part is being early to explore a fast-growing field, AI-assisted development, in a consulting industry where this is becoming increasingly relevant, and knowing our findings will be used practically to decide how future ServiceNow projects are built at KPMG. We also got a glimpse of the company culture when the whole office gathered in the lobby to mark King Harald's funeral, a reminder of the sense of community at the workplace beyond the tasks themselves.",
                 "status-badge-other": "Other",
                 "status-other-p1": "Agreed office days are 1 to 2 days per week, with Wednesdays and Thursdays working best, with flexibility for home office when needed. We are two interns, Einar and I, and we split tasks and responsibilities between us with regular check-ins on progress. The internship period is autumn 2026, and as of now (week 37) we have 7 logged days.",
-                "status-sources": "Sources: <a href=\"https://www.cpapracticeadvisor.com/2025/01/10/kpmg-closed-out-2024-with-global-revenue-of-38-4-billion/154278/\" target=\"_blank\" rel=\"noopener\">CPA Practice Advisor</a>, <a href=\"https://www.statista.com/statistics/484041/number-of-employees-of-kpmg/\" target=\"_blank\" rel=\"noopener\">Statista</a>, <a href=\"https://www.finansavisen.no/revisjon-og-radgivning/2024/05/26/8134855/kpmg-fusjonerer-med-kpmg\" target=\"_blank\" rel=\"noopener\">Finansavisen</a>, our own weekly diaries and the projects page."
+                "status-sources": "Sources: <a href=\"https://kpmg.com/xx/en/media/press-releases/2024/12/robust-growth-for-kpmg-as-global-revenues-rise-5-percent-to-us-dollar-38-point-4-billion.html\" target=\"_blank\" rel=\"noopener\">KPMG</a>, <a href=\"https://www.cpapracticeadvisor.com/2025/01/10/kpmg-closed-out-2024-with-global-revenue-of-38-4-billion/154278/\" target=\"_blank\" rel=\"noopener\">CPA Practice Advisor</a>, <a href=\"https://www.statista.com/statistics/484041/number-of-employees-of-kpmg/\" target=\"_blank\" rel=\"noopener\">Statista</a>, <a href=\"https://www.finansavisen.no/revisjon-og-radgivning/2024/05/26/8134855/kpmg-fusjonerer-med-kpmg\" target=\"_blank\" rel=\"noopener\">Finansavisen</a>, our own weekly diaries and the projects page."
             }
         };
 

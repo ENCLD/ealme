@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Refleksjon</title>
-    <link rel="stylesheet" href="site.css?v=3">
+    <link rel="stylesheet" href="site.css?v=5">
 
     <style>
         /* Container alignment for language switchers */
@@ -46,11 +46,6 @@
             font-size: 15px;
             line-height: 1.7;
             white-space: pre-line;
-        }
-
-        /* site.css removes card top padding for banner cards; restore it for cards without a banner */
-        .project-card.sn-card:not(:has(> .sn-banner)) {
-            padding-top: 26px;
         }
     </style>
 </head>
@@ -141,7 +136,6 @@
         <section class="projects">
 
             <article class="project-card sn-card">
-                <div class="sn-banner blue"></div>
                 <div class="project-header">
                     <span class="project-name" data-i18n="sec-work-badge">Arbeid</span>
                     <h3 class="project-title" data-i18n="sec-work-title">Hva har vi jobbet med?</h3>
@@ -151,7 +145,6 @@
 
             <article class="project-card sn-card">
                 <div class="project-header">
-                    <span class="project-name" data-i18n="sec-einar-badge">Einar</span>
                     <h3 class="project-title" data-i18n="sec-einar-title">Einars refleksjon</h3>
                 </div>
                 <p class="reflection-text" data-i18n="sec-einar-text">Jeg er skikkelig glad for at KPMG valgte oss til praksisplassene. Det har vært en givende periode med masse nye rammeverk, verktøy og plattformer. 
@@ -168,7 +161,6 @@
 
             <article class="project-card sn-card">
                 <div class="project-header">
-                    <span class="project-name" data-i18n="sec-hamdi-badge">Hamdi</span>
                     <h3 class="project-title" data-i18n="sec-hamdi-title">Hamdis refleksjon</h3>
                 </div>
                 <p class="reflection-text" data-i18n="sec-hamdi-text">I praksisperioden har jeg utviklet meg både faglig og personlig. Jeg har lært å bruke ServiceNow og fått en bedre forståelse av hvordan plattformen brukes til å lage løsninger tilpasset kunders behov. Det har vært nyttig å lære teknologien i praksis, ikke bare gjennom teori.
@@ -204,9 +196,7 @@
                 "header-note": "A reflection on the whole internship: what we have done, what we have learned, and what remains.",
                 "sec-work-badge": "Work",
                 "sec-work-title": "What have we worked on?",
-                "sec-einar-badge": "Einar",
                 "sec-einar-title": "Einar's reflection",
-                "sec-hamdi-badge": "Hamdi",
                 "sec-hamdi-title": "Hamdi's reflection",
                 "sec-work-text": "At KPMG we have worked with Claude Code and the ServiceNow platform. The goal for the period was to create a \"recipe\" documenting how Claude Code can be used to develop ServiceNow applications. We have looked at model choice, prompting, cost and development time. At the start we had to take some ServiceNow courses, and along the way we have had discussions with colleagues about the use of AI. This has taught us when and how to use AI. We will bring this competence with us to the next project.",
                 "sec-einar-text": "I am really glad that KPMG chose us for the internship positions. It has been a rewarding period with lots of new frameworks, tools and platforms.\n\nServiceNow is one of the platforms I had never heard of before, even though it is used by companies all over the world. Since this was completely new, there were some challenges along the way, but I like learning new things, so it was not a problem. After some exploring and a few courses, we were suddenly under way with documenting, testing and exploring.\n\nBy using AI during the internship, I have also learned a lot about how, when and what to use AI for. The tests are some of what has taught me the most. AI has clear weaknesses that one should know about and take into account. I now understand that AI is not a pure replacement for a developer, but rather a tool for developing faster and building more advanced applications.\n\nAlong the way, I have also gained a better understanding of what the consultant role involves. We have not taken part in projects as consultants, but we have gained insight into how consultants work and how they use ServiceNow to create solutions for customers.\n\nOne of the most important things I take with me from the internship is that I do not need to know everything in advance. I will keep exploring, asking questions and talking to more experienced colleagues to learn even more.",
