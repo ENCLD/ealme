@@ -2351,3 +2351,236 @@ h1 {
         display: none;
     }
 }
+
+/* Cards without a banner get their top padding back */
+
+.project-card.sn-card:not(:has(> .sn-banner)) {
+    padding-top: 26px;
+}
+
+/* ==============================
+   Diary front page: paper, polaroids and handwriting
+   (scoped to .diary so the other pages keep their look)
+   ============================== */
+
+.diary {
+    --primary-color: #faf7f0;
+    --card-border: #e6dfd0;
+    --ink: #2b2f38;
+}
+
+.diary h1,
+.diary .section-head h2,
+.diary .about h2,
+.diary .week-heading {
+    font-family: var(--hand-font);
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 1.05;
+}
+
+.diary h1 { font-size: clamp(60px, 8vw, 88px); }
+
+.diary .section-head h2,
+.diary .about h2 { font-size: 36px; }
+
+.diary .section-head .hand { font-size: 24px; }
+
+/* Team */
+
+.team-notes {
+    display: grid;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.team-note {
+    display: flex;
+    align-items: center;
+    gap: 34px;
+}
+
+    .team-note:nth-child(even) { flex-direction: row-reverse; }
+
+    .team-note .polaroid {
+        position: relative;
+        flex: none;
+        width: 190px;
+        transform: rotate(-3deg);
+    }
+
+    .team-note:nth-child(even) .polaroid { transform: rotate(3deg); }
+
+    .team-note .polaroid:hover { transform: rotate(0) scale(1.03); }
+
+    .team-note figcaption { font-size: 28px; }
+
+    .team-note p {
+        margin: 0;
+        color: var(--ink);
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+/* About the project */
+
+.about {
+    max-width: 660px;
+    margin: 0 0 52px;
+}
+
+    .about h2 { margin: 0 0 10px; }
+
+    .about p {
+        margin: 0;
+        color: var(--ink);
+        font-size: 16px;
+        line-height: 1.7;
+    }
+
+    .about a {
+        color: var(--kpmg-blue);
+        font-weight: 600;
+        text-underline-offset: 3px;
+    }
+
+/* Search: a line on the page instead of a toolbar */
+
+.diary .sn-filter {
+    border-radius: 0;
+    padding: 10px 2px;
+    background: var(--primary-color);
+    border-bottom: 2px solid var(--ink);
+    box-shadow: none;
+}
+
+    .diary .sn-filter svg,
+    .diary .sn-filter-count { color: #5c6470; }
+
+    .diary .sn-filter input {
+        background: transparent;
+        border-color: transparent;
+        color: var(--ink);
+    }
+
+        .diary .sn-filter input::placeholder { color: #6b7280; }
+
+        .diary .sn-filter input:focus {
+            background: #fff;
+            border-color: var(--kpmg-light-blue);
+        }
+
+/* Entries */
+
+.diary .days { gap: 56px; }
+
+.diary .week-group { gap: 0; }
+
+.diary .week-heading {
+    font-size: 40px;
+    color: var(--kpmg-blue);
+}
+
+.diary .day-card {
+    padding: 20px 0 28px;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+    .diary .day-card::before { display: none; }
+
+    .diary .day-card:hover {
+        box-shadow: none;
+        transform: none;
+    }
+
+    .diary .day-card + .day-card { border-top: 1px dashed #cfc6b3; }
+
+    .diary .day-card > p {
+        max-width: 68ch;
+        color: var(--ink);
+    }
+
+.diary .day-header {
+    align-items: baseline;
+    gap: 10px;
+    margin-bottom: 8px;
+}
+
+.diary .day-number,
+.diary .day-header time {
+    font-family: var(--hand-font);
+    font-size: 26px;
+    font-weight: 600;
+    line-height: 1.1;
+}
+
+.diary .day-number {
+    width: auto;
+    height: auto;
+    background: none;
+    color: #0077b3;
+}
+
+.diary .day-header time { color: #5c6470; }
+
+.diary .day-photos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 22px;
+    margin-top: 26px;
+}
+
+    .diary .day-photos .polaroid {
+        position: relative;
+        flex: 0 1 220px;
+        transform: rotate(-2deg);
+    }
+
+    .diary .day-photos .polaroid:nth-child(even) { transform: rotate(1.8deg) translateY(6px); }
+
+    .diary .day-photos .polaroid:hover { transform: rotate(0) scale(1.03); }
+
+    .diary .day-photos img {
+        aspect-ratio: 1 / 1;
+        max-height: none;
+        border-radius: 2px;
+    }
+
+        .diary .day-photos img:hover {
+            transform: none;
+            box-shadow: none;
+        }
+
+.diary .day-polaroid {
+    position: relative;
+    width: min(440px, 100%);
+    margin-top: 34px;
+    transform: rotate(-1.2deg);
+}
+
+    .diary .day-polaroid img { aspect-ratio: 16 / 10; }
+
+@media (max-width: 600px) {
+    .team-note,
+    .team-note:nth-child(even) {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 22px;
+    }
+
+    .team-note:nth-child(even) .polaroid { align-self: flex-end; }
+
+    .diary .day-photos { gap: 16px; }
+
+    .diary .day-photos .polaroid { flex-basis: calc(50% - 8px); }
+}
+
+/* Source links inside running text */
+
+.project-card p a {
+    color: var(--kpmg-blue);
+    text-underline-offset: 3px;
+}
